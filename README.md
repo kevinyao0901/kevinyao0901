@@ -1,44 +1,42 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/kevin-dark-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kevin-light-static.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kevin-dark.svg">
+  <img src="./assets/kevin-light.svg" width="100%" alt="Kevin">
+</picture>
 
-<img src="https://images.weserv.nl/?url=raw.githubusercontent.com/kevinyao0901/kevinyao0901/main/png/Doge.jpg&h=360&w=360&fit=cover&mask=circle&maxage=7d"/>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hello-static.svg">
+    <img src="./assets/hello.svg" width="360" alt="Doge waving. Hi, I’m Kevin! Welcome to my profile.">
+  </picture>
+</p>
 
-</div>
-
-<div align="center">
-
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2DB136&center=true&width=435&lines=Hi+there+!+I'm+Kevin+!;Welcom+to+my+homepage!)](https://git.io/typing-svg)
-
-<a href="https://github.com/kevinyao0901"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="5%"></a>
-
-</div>
-
-## Research 🧐
+### <img src="./assets/research.svg" width="22" height="22" align="absmiddle" alt=""> Research
 
 <!--START_SECTION:research-->
 
+**Can a language model recover from a mistake halfway through an answer?**
 
-Current research focuses on enhancing the resilience of Large Language Models (LLMs) against incorrect predictions. Work involves developing methods to ensure that LLMs can handle errors efficiently, maintain performance stability, and recover from potential inaccuracies during inference.
-
+I study how errors spread during inference and how to help large language models correct course before one wrong prediction leads to another.
 
 <!--END_SECTION:research-->
 
-## Github Status 🥰
+### <img src="./assets/activity.svg" width="22" height="22" align="absmiddle" alt=""> GitHub activity
 
-<div style="display: flex; gap: 8px;">
-<img src="https://github-readme-stats.vercel.app/api?username=kevinyao0901&count_private=true&show_icons=true&hide_border=true"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kevinyao0901&hide_border=true"/>
-</div>
-
-
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/stats-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/stats-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/stats-light.svg" width="100%" alt="Public repositories, stars, followers and primary languages by repository">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/github-contribution-grid-snake.svg" width="100%" alt="A snake tracing my GitHub contributions over the past year">
 </picture>
 
-
- ![Markdown](https://img.shields.io/badge/markdown%20💘-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
-
-
+<p align="center">
+  <img src="./assets/markdown.svg" width="155" align="absmiddle" alt="Made with Markdown and love">
+  <img src="https://komarev.com/ghpvc/?username=kevinyao0901&amp;style=flat-square&amp;color=2563eb&amp;label=PROFILE+VIEWS" height="20" align="absmiddle" alt="Profile views">
+</p>

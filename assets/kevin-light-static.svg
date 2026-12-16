@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title">
+<title id="title">Kevin</title>
+<defs>
+ <radialGradient id="halo"><stop stop-color="#9bc5ff" stop-opacity="0.32"/><stop offset="1" stop-color="#f7f9ff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1.05" fill="#7490be" opacity=".3"/></pattern>
+</defs>
+<rect width="1200" height="400" rx="16" fill="#f7f9ff"/>
+<rect width="1200" height="400" fill="url(#grid)"/>
+<ellipse cx="600" cy="200" rx="548" ry="294" fill="url(#halo)"/>
+<g fill="none" stroke-linejoin="round">
+<path stroke="#7490be"  d="M54 44 38 44M46 52 46 36" stroke-width="1.4" opacity="0.8"/>
+<path stroke="#7490be"  d="M54 356 38 356M46 364 46 348" stroke-width="1.4" opacity="0.8"/>
+<path stroke="#7490be"  d="M1162 44 1146 44M1154 52 1154 36" stroke-width="1.4" opacity="0.8"/>
+<path stroke="#7490be"  d="M1162 356 1146 356M1154 364 1154 348" stroke-width="1.4" opacity="0.8"/>
+<path stroke="#7490be"  d="M195 200 60 200" stroke-width="1" opacity="0.56"/>
+<path stroke="#0395cc"  d="M135.4 200 109.4 200" stroke-width="2.5" opacity="1"/>
+<path stroke="#7490be"  d="M1005 200 1140 200" stroke-width="1" opacity="0.56"/>
+<path stroke="#0395cc"  d="M1064.6 200 1090.6 200" stroke-width="2.5" opacity="1"/>
+<path  d="M273 106 273 292" stroke-width="30.6" stroke="#081327"/><defs><clipPath id="trim1">
+<rect x="0" width="1200" y="106" height="186"/></clipPath></defs><g clip-path="url(#trim1)">
+<path  d="M410 90 272 233" stroke-width="30.6" stroke="#081327"/></g><defs><clipPath id="trim2">
+<rect x="0" width="1200" y="106" height="186"/></clipPath></defs><g clip-path="url(#trim2)">
+<path  d="M325 178 413 307" stroke-width="30.6" stroke="#081327"/></g>
+<path  d="M548 249C538 269 520 280 494 280 457 280 432 255 432 220 432 183 458 157 493 157 531 157 554 183 552 217 510 217 472 217 432 217" stroke-width="30.6" stroke="#081327"/><defs><clipPath id="trim4">
+<rect x="0" width="1200" y="147" height="145"/></clipPath></defs><g clip-path="url(#trim4)">
+<path  d="M581 134 646 277 650 277 715 134" stroke-width="30.6" stroke="#081327"/></g>
+<path  d="M757 147 757 292" stroke-width="30.6" stroke="#081327"/>
+<path  d="M821 147 821 292" stroke-width="30.6" stroke="#081327"/>
+<path  d="M821 221C821 187 844 159 877 159 911 159 929 180 929 213 929 236 929 261 929 292" stroke-width="30.6" stroke="#081327"/>
+<path stroke-linecap="round" d="M757 105 757 105.1" stroke-width="35.6" stroke="#1753fb"/>
+</g>
+</svg>
