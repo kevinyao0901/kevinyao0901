@@ -1,7 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/kevin-dark-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kevin-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/kevin-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/kevin-light.svg">
   <img src="./assets/kevin-light.svg" width="100%" alt="Kevin">
 </picture>
 
@@ -25,9 +24,8 @@ I study how errors spread during inference and how to help large language models
 ### <img src="./assets/activity.svg" width="22" height="22" align="absmiddle" alt=""> GitHub activity
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/stats-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/stats-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/stats-light.svg">
   <img src="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/stats-light.svg" width="100%" alt="Public repositories, stars, followers and primary languages by repository">
 </picture>
 
