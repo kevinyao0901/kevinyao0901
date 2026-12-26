@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="350" viewBox="0 0 440 350" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#0c1b34">
+  <title>19 public repositories, 10 stars on non-forks, 5 followers. Primary language counts exclude forks and unclassified repositories.</title>
+  <rect x="1" y="1" width="438" height="164" rx="14" fill="#f5f8ff" stroke="#d5e1f0"/>
+  <path d="M24 58H416M24 107H416" stroke="#d5e1f0"/>
+    <g transform="translate(24 34)">
+      <path d="M4 18V5q0-2 2-2h13v14H6q-4 0-2 4h15v-4M8 7h7" transform="translate(0 -12)" fill="none" stroke="#195fe1" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="38" y="6" fill="#38506b">Public repositories</text>
+      <text x="390" y="7" text-anchor="end" font-size="24" font-weight="bold">19</text>
+    </g>
+    <g transform="translate(24 83)">
+      <path d="m12 2 3 6.5 7 1-5.2 5 .9 7L12 18l-6 3.5 1-7-5-5 7-1Z" transform="translate(0 -12)" fill="none" stroke="#195fe1" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="38" y="6" fill="#38506b">Stars earned</text>
+      <text x="390" y="7" text-anchor="end" font-size="24" font-weight="bold">10</text>
+    </g>
+    <g transform="translate(24 132)">
+      <path d="M15 20v-2a6 5 0 0 0-12 0v2M9 3a4 4 0 1 1 0 8 4 4 0 1 1 0-8M16 4q6 3 0 6m1 4q5 1 4 6" transform="translate(0 -12)" fill="none" stroke="#195fe1" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="38" y="6" fill="#38506b">Followers</text>
+      <text x="390" y="7" text-anchor="end" font-size="24" font-weight="bold">5</text>
+    </g>
+  <g transform="translate(0 184)">
+    <rect x="1" y="1" width="438" height="164" rx="14" fill="#f5f8ff" stroke="#d5e1f0"/>
+    <text x="24" y="35" font-weight="bold">Primary languages</text>
+    <text x="416" y="35" font-size="15" text-anchor="end" fill="#38506b">13 repos · forks excluded</text>
+    <rect x="24" y="54" width="171.69230769230768" height="11" rx="3" fill="#2563db"/>
+    <g transform="translate(30 98)">
+      <circle cy="-5" r="5" fill="#2563db"/>
+      <text x="13" fill="#38506b" font-size="16">Python</text>
+      <text x="111" text-anchor="end" font-weight="bold" font-size="16">6</text>
+    </g>
+    <rect x="199.69230769230768" y="54" width="85.84615384615384" height="11" rx="3" fill="#129bb7"/>
+    <g transform="translate(164 98)">
+      <circle cy="-5" r="5" fill="#129bb7"/>
+      <text x="13" fill="#38506b" font-size="16">C++</text>
+      <text x="111" text-anchor="end" font-weight="bold" font-size="16">3</text>
+    </g>
+    <rect x="289.53846153846155" y="54" width="28.615384615384617" height="11" rx="3" fill="#8669d8"/>
+    <g transform="translate(298 98)">
+      <circle cy="-5" r="5" fill="#8669d8"/>
+      <text x="13" fill="#38506b" font-size="16">C</text>
+      <text x="111" text-anchor="end" font-weight="bold" font-size="16">1</text>
+    </g>
+    <rect x="322.1538461538462" y="54" width="28.615384615384617" height="11" rx="3" fill="#609fea"/>
+    <g transform="translate(30 133)">
+      <circle cy="-5" r="5" fill="#609fea"/>
+      <text x="13" fill="#38506b" font-size="16">HTML</text>
+      <text x="111" text-anchor="end" font-weight="bold" font-size="16">1</text>
+    </g>
+    <rect x="354.76923076923083" y="54" width="28.615384615384617" height="11" rx="3" fill="#22ac82"/>
+    <g transform="translate(164 133)">
+      <circle cy="-5" r="5" fill="#22ac82"/>
+      <text x="13" fill="#38506b" font-size="16">Java</text>
+      <text x="111" text-anchor="end" font-weight="bold" font-size="16">1</text>
+    </g>
+    <rect x="387.3846153846155" y="54" width="28.615384615384617" height="11" rx="3" fill="#df924e"/>
+    <g transform="translate(298 133)">
+      <circle cy="-5" r="5" fill="#df924e"/>
+      <text x="13" fill="#38506b" font-size="16">JavaScript</text>
+      <text x="111" text-anchor="end" font-weight="bold" font-size="16">1</text>
+    </g>
+  </g>
+</svg>
