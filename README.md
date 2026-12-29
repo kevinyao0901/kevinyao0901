@@ -34,6 +34,10 @@ I study how errors spread during inference and how to help large language models
   <img src="https://raw.githubusercontent.com/kevinyao0901/kevinyao0901/output/github-contribution-grid-snake.svg" width="100%" alt="A snake tracing my GitHub contributions over the past year">
 </picture>
 
+<a href="https://kevinyao0901.github.io/kevinyao0901/">
+  <img src="./docs/cover.svg" width="100%" alt="Take a break. Play a round of Minesweeper.">
+</a>
+
 <p align="center">
   <img src="./assets/markdown.svg" width="155" align="absmiddle" alt="Made with Markdown and love">
   <img src="https://komarev.com/ghpvc/?username=kevinyao0901&amp;style=flat-square&amp;color=2563eb&amp;label=PROFILE+VIEWS" height="20" align="absmiddle" alt="Profile views">

@@ -15,7 +15,7 @@ header{margin:auto;max-width:1260px;padding:0 4%;height:80px;border-bottom:1px s
 #language{color:#88c6ff}
 main{display:grid;grid-template-columns:minmax(330px,405px) minmax(415px,536px);gap:clamp(34px,7vw,114px);padding:30px 5% 44px;justify-content:center;align-items:center;min-height:calc(100svh - 80px)}
 .intro{position:relative;min-width:0}
-.art{position:relative;margin:0 -10% 8px;width:120%;aspect-ratio:1.9;overflow:hidden;mask-image:radial-gradient(ellipse closest-side,#000 73%,transparent 100%)}
+.art{position:relative;margin:0 -10% 8px;width:120%;aspect-ratio:1.9;overflow:hidden;mask-image:radial-gradient(ellipse closest-side,#000 81%,transparent 100%)}
 .art img{position:absolute;width:194%;left:-91.3%;top:-2%}
 h1{font-size:clamp(44px,4.5vw,64px);font-weight:730;line-height:1.1;letter-spacing:-.059em;margin:0}
 .description{margin:16px 0 29px;max-width:390px;font-size:17px;color:var(--quiet)}
@@ -87,9 +87,10 @@ dialog button{padding:10px 22px;font-weight:bold;border-radius:9px;width:100%}
   .tools{gap:2px}.tools button{font-size:13px;padding:8px}
   main{max-width:548px;display:block;padding:17px 12px 28px;margin:auto;min-height:0}
   h1{font-size:34px}
-  .keys,.description{display:none}
+  .keys{display:none}
+  .description{font-size:14px;margin:5px 0 0}
   .intro{padding:0 4px}
-  .art{position:absolute;top:-10px;right:0;width:98px;margin:0;mask-image:radial-gradient(ellipse 33% 50%,#000 76%,transparent)}
+  .art{position:absolute;top:-4px;right:-10px;width:118px;margin:0;mask-image:radial-gradient(ellipse 42% 50%,#000 81%,transparent)}
   #levels{margin:15px 0 13px;gap:6px}
   #levels button{font-size:14px;line-height:1.4;padding:6px 0;border-radius:9px}
   #levels small{font-size:12px;margin-top:1px}

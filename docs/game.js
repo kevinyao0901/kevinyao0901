@@ -7,7 +7,7 @@ const difficulty = [...$('levels').children]
 const tools = [...$('modes').children]
 const words = {
   en: {
-    title:'Minesweeper', help:'How to play', goal:'Clear every safe tile. Leave the mines untouched.',
+    title:'Minesweeper', help:'How to play', goal:'Take a break and play a round.',
     easy:'Easy', medium:'Medium', hard:'Hard', mines:'Mines', time:'Time', best:'Best',
     reveal:'Reveal', flag:'Flag', new:'New game', move:'Move', back:'Got it',
     rule1:'Open every tile without a mine to win. Your first reveal and its neighbors are always safe.',
@@ -21,7 +21,7 @@ const words = {
     adjacent:'Nearby mines', difficulty:'Difficulty', field:'Minefield', tool:'Tool'
   },
   zh: {
-    title:'扫雷', help:'玩法', goal:'翻开所有安全格，避开藏在棋盘里的地雷。',
+    title:'扫雷', help:'玩法', goal:'休息一下，来一局扫雷吧。',
     easy:'简单', medium:'中等', hard:'困难', mines:'剩余雷数', time:'用时', best:'最佳',
     reveal:'翻开', flag:'插旗', new:'新游戏', move:'移动', back:'知道了',
     rule1:'翻开所有没有地雷的格子就能获胜。首次翻开的格子和周围一圈一定安全。',

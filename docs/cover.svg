@@ -1,88 +1,86 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="282" viewBox="0 0 1000 282" role="img" aria-labelledby="title">
-<title id="title">Kevin Arcade · Play Minesweeper</title>
+<title id="title">Take a break. Play a round of Minesweeper.</title>
 <defs>
   <linearGradient id="bg" x2="1" y2=".28"><stop stop-color="#080f20"/><stop offset="1" stop-color="#091735"/></linearGradient>
-  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle r="1" cx="11" cy="11" fill="#8fb8ff" opacity=".24"/></pattern>
-  <radialGradient id="aura"><stop stop-color="#1668ff" stop-opacity=".7"/><stop offset="1" stop-color="#0b52fc" stop-opacity="0"/></radialGradient>
-  <radialGradient id="orb" cx=".25" cy=".13" r=".9">
-    <stop stop-color="#63eaff"/><stop offset=".23" stop-color="#408fff"/><stop offset=".53" stop-color="#164ddc"/><stop offset=".82" stop-color="#091450"/><stop offset=".95" stop-color="#0d2989"/><stop offset="1" stop-color="#2669ff"/>
-  </radialGradient>
-  <linearGradient id="steel"><stop stop-color="#397fff"/><stop offset=".28" stop-color="#82eaff"/><stop offset=".36" stop-color="#2671ff"/><stop offset=".76" stop-color="#11216e"/><stop offset="1" stop-color="#398fff"/></linearGradient>
-  <linearGradient id="cta" x1="0" x2="1"><stop stop-color="#2063f5"/><stop offset="1" stop-color="#388aff"/></linearGradient>
-  <g id="pin">
-    <ellipse cy="-69" rx="15" ry="8" fill="#051b63" stroke="#3e8aff"/>
-    <path d="M-11-69 -9-101H9L11-69Q0-63-11-69" fill="url(#steel)"/>
-    <ellipse cy="-101" rx="10" ry="4.5" fill="#0d3683" stroke="#a0ecff" stroke-width="1.6"/>
-    <ellipse cy="-101" rx="6" ry="2.8" fill="#90faff"/>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle r="1" cx="11" cy="11" fill="#92bcff" opacity=".21"/></pattern>
+  <radialGradient id="aura"><stop stop-color="#1b75ff" stop-opacity=".65"/><stop offset="1" stop-color="#0a4bff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tile" x2=".35" y2="1">
+    <stop stop-color="#73bdff"/><stop offset=".25" stop-color="#418aff"/><stop offset="1" stop-color="#1553da"/>
+  </linearGradient>
+  <linearGradient id="key" x2=".25" y2="1">
+    <stop stop-color="#344e8a"/><stop offset="1" stop-color="#122860"/>
+  </linearGradient>
+  <linearGradient id="gem" x2=".5" y2="1"><stop stop-color="#e2ffff"/><stop offset="1" stop-color="#45ebe2"/></linearGradient>
+  <linearGradient id="silk" x2="1" y2=".22">
+    <stop stop-color="#56e5da"/><stop offset=".28" stop-color="#aaffea"/><stop offset=".66" stop-color="#27d3bc"/><stop offset="1" stop-color="#6fffe6"/>
+  </linearGradient>
+  <linearGradient id="cta"><stop stop-color="#1d5eed"/><stop offset="1" stop-color="#3486ff"/></linearGradient>
+  <path id="face" d="M-29-2Q-33 0-29 2L-4 14Q0 16 4 14L29 2Q33 0 29-2L4-14Q0-16-4-14Z"/>
+  <g id="tile3d" stroke-linejoin="round">
+    <path d="M-31 0v10Q-31 13-27 15L-4 26Q0 28 4 26L27 15Q31 13 31 10V0Z" fill="#0b288c" stroke="#091854"/>
+    <path d="M-31 0v10Q-31 13-27 15L-4 26Q-2 27 0 27V12Z" fill="#184ce2"/>
+    <use href="#face" fill="url(#tile)" stroke="#7fbaff" stroke-width="1.2"/>
+    <path d="M-27-2-4-13Q0-15 4-13L10-10" stroke="#b5ebff" stroke-linecap="round" fill="none"/>
   </g>
-  <g id="cell"><rect width="46" height="46" x="-23" y="-23" rx="7" fill="#102858" stroke="#2865be" stroke-width="1.5"/><path d="M-16-18h21" stroke="#4e94ff" opacity=".65"/></g>
-  <g id="flag"><use href="#cell"/><path d="M-6 12v-24M-12 12H0" stroke="#b6ceff" fill="none" stroke-width="2.4"/><path d="M-5-12 12-6-5 1Z" fill="#68f4dc"/></g>
-  <path id="plus" d="M-6 0H6M0-6V6" stroke="#66acff" stroke-width="1.5"/>
+  <g id="open">
+    <use href="#face" y="9" fill="url(#key)" stroke="#4877ce" stroke-width="1.1"/>
+  </g>
+  <g id="one"><use href="#open"/><path d="M-4 4 2 2V15" fill="none" stroke="#82d9ff" stroke-width="4" stroke-linejoin="round"/></g>
+  <g id="two"><use href="#open"/><path d="M-6 5C-5-1 7 0 5 6Q4 9-5 14H6" fill="none" stroke="#71f8dd" stroke-width="3.4" stroke-linejoin="round"/></g>
   <path id="spark" d="M0-11Q1-1 10 0 1 1 0 11-1 1-10 0-1-1 0-11" fill="#bffff8"/>
   <clipPath id="crop"><rect width="1000" height="282" rx="18"/></clipPath>
 </defs>
 <g clip-path="url(#crop)">
   <rect width="1000" height="282" fill="url(#bg)"/>
   <rect width="1000" height="282" fill="url(#dots)"/>
-  <ellipse cx="732" cy="145" rx="260" ry="200" fill="url(#aura)"/>
-  <g fill="none" stroke="#438bff" stroke-width="1.2">
-    <circle cx="728" cy="140" r="126" stroke-dasharray="3 8" opacity=".7"/>
-    <ellipse cx="728" cy="140" rx="238" ry="79" transform="rotate(-19 728 140)" opacity=".75"/>
-    <ellipse cx="728" cy="140" rx="240" ry="71" transform="rotate(19 728 140)" opacity=".38"/>
-  </g>
-  <g font-family="Arial,sans-serif" text-anchor="middle" font-size="27" font-weight="700">
-    <g transform="translate(527 142) rotate(-13)">
-      <use href="#cell" y="-52" opacity=".44"/><use href="#cell"/><use href="#cell" y="52" opacity=".64"/>
-      <use href="#flag" x="52" y="-52"/><use href="#cell" x="52"/><use href="#cell" x="52" y="52" opacity=".35"/>
-      <text y="10" fill="#70afff">1</text><text x="52" y="10" fill="#68f4dc">2</text>
+  <ellipse cx="728" cy="162" rx="258" ry="191" fill="url(#aura)"/>
+  <g transform="translate(728 151)">
+    <g fill="none" stroke="#508aff">
+      <ellipse rx="220" ry="81" opacity=".62" transform="rotate(-14)"/>
+      <ellipse rx="205" ry="100" stroke-dasharray="2 7" opacity=".62" transform="rotate(14)"/>
+      <path d="M-209-36h12m-6-6v12M197 19h12m-6-6v12M-95-100h12m-6-6v12"/>
     </g>
-    <g transform="translate(882 161) rotate(14)">
-      <use href="#cell" y="-52"/><use href="#flag"/><use href="#cell" y="52" opacity=".42"/>
-      <use href="#cell" x="52" y="-52" opacity=".34"/><use href="#cell" x="52"/><use href="#cell" x="52" y="52" opacity=".45"/>
-      <text y="-42" fill="#ffab95">3</text><text x="52" y="10" fill="#70afff">1</text>
-    </g>
-  </g>
-  <g transform="translate(728 141) rotate(-16)">
+    <use href="#spark" x="-151" y="-72"/><use href="#spark" x="148" y="54"/>
+    <circle cx="-177" cy="87" r="4" fill="#60c7ff"/><circle cx="133" cy="-98" r="4" fill="#64f9d9"/>
+    <path d="M-167 25-8-51Q0-55 8-51L167 25Q174 29 167 33L8 110Q0 114-8 110L-167 33Q-174 29-167 25Z" fill="#050c30" stroke="#205eff" stroke-width="2"/>
     <g class="float">
-      <use href="#pin"/><use href="#pin" transform="rotate(45)"/><use href="#pin" transform="rotate(90)"/><use href="#pin" transform="rotate(135)"/>
-      <use href="#pin" transform="rotate(180)"/><use href="#pin" transform="rotate(225)"/><use href="#pin" transform="rotate(270)"/><use href="#pin" transform="rotate(315)"/>
-      <circle r="76" fill="url(#orb)" stroke="#59b2ff" stroke-width="1.5"/>
-      <g fill="none" stroke="#92eeff">
-        <path d="M-67-11A68 68 0 0 1-8-67" stroke-width="3" stroke-linecap="round"/>
-        <path d="M-72 20 Q-23 60 48 34 Q67 27 75 13" opacity=".5"/>
-        <path d="M-73-20 Q-14 27 73-17" opacity=".45"/>
-        <circle r="66" stroke-dasharray="2 7" opacity=".54"/>
+      <use href="#tile3d" y="-68"/>
+      <use href="#tile3d" x="-35" y="-51"/><use href="#tile3d" x="35" y="-51"/>
+      <use href="#tile3d" x="-70" y="-34"/><use href="#one" y="-34"/><use href="#tile3d" x="70" y="-34"/>
+      <use href="#tile3d" x="-105" y="-17"/><use href="#open" x="-35" y="-17"/><use href="#open" x="35" y="-17"/><use href="#tile3d" x="105" y="-17"/>
+      <use href="#tile3d" x="-140"/><use href="#two" x="-70"/><use href="#one" x="70"/><use href="#tile3d" x="140"/>
+      <use href="#tile3d" x="-105" y="17"/><use href="#two" x="-35" y="17"/><use href="#one" x="35" y="17"/><use href="#tile3d" x="105" y="17"/>
+      <use href="#tile3d" x="-70" y="34"/><use href="#one" y="34"/><use href="#tile3d" x="70" y="34"/>
+      <use href="#tile3d" x="-35" y="51"/><use href="#tile3d" x="35" y="51"/>
+      <use href="#tile3d" y="68"/>
+      <g transform="translate(0 -10)">
+        <use href="#tile3d"/>
+        <use href="#face" fill="url(#gem)" stroke="#a5fffc" stroke-width="1.5"/>
+        <ellipse rx="12" ry="6" fill="#1064ac"/>
+        <ellipse rx="9" ry="4" cy="-2" fill="#082964"/>
+        <path d="M0-3V-108" stroke="#0b377b" stroke-width="9" stroke-linecap="round"/>
+        <path d="M-1-3V-108" stroke="#deffff" stroke-width="5" stroke-linecap="round"/>
+        <path d="M2-99C36-121 52-76 94-98L77-72 95-52C53-30 38-76 2-54Z" fill="url(#silk)" stroke="#aefff8" stroke-linejoin="round" stroke-width="1.5"/>
+        <path d="M2-99C36-121 52-76 94-98" fill="none" stroke="white" stroke-width="2"/>
+        <path d="M24-68 37-91 50-64ZM31-72 37-82 43-70Z" fill-rule="evenodd" fill="#066579"/>
+        <circle cy="-110" r="5" fill="#e5fbff"/>
       </g>
-      <g transform="translate(12 -12) skewY(-9)">
-        <circle cy="5" r="32" fill="#061855" stroke="#4f98ff" stroke-width="2"/>
-        <circle r="31" fill="url(#steel)"/><circle r="26" fill="#071538"/>
-        <circle r="19" fill="#1661fb" stroke="#52e6ff" stroke-width="3"/>
-        <circle r="10" fill="#a0fff4"/><circle r="5" fill="white"/>
-        <circle class="ping" r="10" fill="none" stroke="#b8ffff" stroke-width="2"/>
-      </g>
-      <circle cx="-32" cy="26" r="6" fill="#16367e" stroke="#60bcff" stroke-width="1.5"/>
-      <circle cx="45" cy="29" r="4" fill="#71e5ff"/>
     </g>
   </g>
-  <use href="#spark" x="597" y="45"/><use href="#spark" x="855" y="226"/>
-  <use href="#plus" x="474" y="211"/><use href="#plus" x="961" y="45"/>
-  <circle cx="594" cy="241" r="4.5" fill="#50e5fe"/><circle cx="850" cy="41" r="4" fill="#81ffdf"/>
-  <g transform="translate(54 56)">
+  <g transform="translate(54 54)">
     <path d="M0 6 10-12 20 6ZM6 3 10-4 14 3Z" fill-rule="evenodd" fill="#6ae6ff"/>
     <text x="34" y="5" fill="#88dcff" font-family="Consolas,monospace" font-size="18" letter-spacing="3">KEVIN / ARCADE</text>
-    <text x="-3" y="82" fill="#f6faff" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="bold" letter-spacing="-2.8">Minesweeper</text>
-    <rect y="116" width="173" height="54" rx="12" fill="url(#cta)"/>
-    <path d="M25 134 39 143 25 152Z" fill="#fff"/>
-    <text x="54" y="151" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="22" fill="#fff">Play now</text>
-    <text x="196" y="149" font-family="Consolas,monospace" font-size="17" fill="#b0c8ef">3 levels</text>
+    <text x="-3" y="73" fill="#f6faff" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="bold" letter-spacing="-2.3">Take a break.</text>
+    <text x="0" y="111" fill="#bdd4f7" font-family="Arial,Helvetica,sans-serif" font-size="24">Play a round of Minesweeper.</text>
+    <rect y="137" width="170" height="52" rx="12" fill="url(#cta)"/>
+    <path d="M24 154 38 163 24 172Z" fill="#fff"/>
+    <text x="53" y="171" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="22" fill="#fff">Play now</text>
   </g>
 </g>
 <style>
 @media (prefers-reduced-motion:no-preference){
-  .float{animation:hover 4s ease-in-out infinite}
-  .ping{animation:signal 2s ease-out infinite}
-  @keyframes hover{50%{transform:translate(0,-6px) rotate(5deg)}}
-  @keyframes signal{0%{opacity:0}20%{opacity:.85}100%{opacity:0;transform:scale(2.4)}}
+  .float{animation:glide 4s ease-in-out infinite}
+  @keyframes glide{50%{transform:translateY(-6px)}}
 }
 </style>
 </svg>
