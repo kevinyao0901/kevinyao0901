@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070d1a">
+  <title>Minesweeper · Kevin Arcade</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 28 16 3 30 28ZM10 24 16 13 22 24Z' fill-rule='evenodd' fill='%234e9aff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="game.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V3M2 21h7"/><path d="M5 3 21 8.5 5 14Z" fill="currentColor" stroke-width="1"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M9 2h6M12 2v3M18 7l2-2M12 14v-4"/></symbol>
+  <symbol id="best" viewBox="0 0 24 24"><path d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v6m-5 0h10"/></symbol>
+  <symbol id="restart" viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 .6 6M4 4v6h6"/></symbol>
+  <symbol id="pointer" viewBox="0 0 24 24"><path d="M4 3 21 11 14 13 11 21Z"/></symbol>
+  <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4 2.8q-1 .5-1 2M12 17h.01"/></symbol>
+  <symbol id="mine" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5" stroke-width="2.6"/><circle cx="12" cy="12" r="6.6" fill="currentColor"/><circle cx="10" cy="10" r="1.7" fill="#0b1933" stroke="none"/></symbol>
+</svg>
+<header>
+  <a class="brand" href="https://github.com/kevinyao0901" aria-label="Kevin on GitHub"><svg viewBox="0 0 32 32"><path d="M2 28 16 3 30 28ZM10 24 16 13 22 24Z" fill-rule="evenodd" fill="currentColor" stroke="none"/></svg>KEVIN <span>/</span> ARCADE</a>
+  <div class="tools">
+    <button id="language" type="button">中文</button>
+    <button id="guide" type="button"><svg><use href="#help"/></svg><span data-text="help">How to play</span></button>
+  </div>
+</header>
+<main>
+  <section class="intro">
+    <div class="art" aria-hidden="true"><img src="cover.svg" alt=""></div>
+    <h1 data-text="title">Minesweeper</h1>
+    <p class="description" data-text="goal">Clear every safe tile. Leave the mines untouched.</p>
+    <div id="levels" role="group" aria-label="Difficulty">
+      <button type="button" aria-pressed="true"><span data-text="easy">Easy</span><small>9 × 9</small></button>
+      <button type="button" aria-pressed="false"><span data-text="medium">Medium</span><small>12 × 12</small></button>
+      <button type="button" aria-pressed="false"><span data-text="hard">Hard</span><small>16 × 16</small></button>
+    </div>
+    <div class="keys"><span><kbd>F</kbd> <span data-text="flag">Flag</span></span><span><kbd>R</kbd> <span data-text="new">New game</span></span><span><kbd>↑↓←→</kbd> <span data-text="move">Move</span></span></div>
+  </section>
+  <section class="console" aria-label="Minesweeper">
+    <div class="metrics">
+      <div><svg><use href="#mine"/></svg><div><small data-text="mines">Mines</small><strong id="left">10</strong></div></div>
+      <div><svg><use href="#clock"/></svg><div><small data-text="time">Time</small><strong id="time">00:00</strong></div></div>
+      <div><svg><use href="#best"/></svg><div><small data-text="best">Best</small><strong id="bestTime">--:--</strong></div></div>
+    </div>
+    <div id="board" role="group" aria-label="Minefield" aria-describedby="status"></div>
+    <div class="controls">
+      <div id="modes" role="group" aria-label="Tool">
+        <button type="button" aria-pressed="true"><svg><use href="#pointer"/></svg><span data-text="reveal">Reveal</span></button>
+        <button type="button" aria-pressed="false"><svg><use href="#flag"/></svg><span data-text="flag">Flag</span></button>
+      </div>
+      <button id="newGame" type="button"><svg><use href="#restart"/></svg><span data-text="new">New game</span></button>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+</main>
+<dialog id="rules">
+  <form method="dialog">
+    <h2 data-text="help">How to play</h2>
+    <p data-text="rule1"></p><p data-text="rule2"></p><p data-text="rule3"></p><p data-text="rule4"></p>
+    <button data-text="back" autofocus>Got it</button>
+  </form>
+</dialog>
+<noscript>Enable JavaScript to play Minesweeper.</noscript>
+</body>
+</html>
