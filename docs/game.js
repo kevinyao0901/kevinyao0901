@@ -92,17 +92,29 @@ function renderRecords() {
   offerScore()
 }
 
+async function readRecords(url, headers) {
+  const controller = new AbortController()
+  const timeout = setTimeout(() => controller.abort(), 5000)
+  try {
+    const response = await fetch(url, {headers, signal:controller.signal, credentials:'omit'})
+    if (!response.ok) throw Error('Score request failed')
+    const list = await response.json()
+    if (!Array.isArray(list) || list.length !== 3 || !list.every(r => r === null ||
+      (Number.isSafeInteger(r.cs) && r.cs >= 0 && /^[a-z0-9-]{1,39}$/i.test(r.user)))) throw Error('Invalid records')
+    return list
+  } finally {
+    clearTimeout(timeout)
+  }
+}
+
 async function refresh() {
   if ($('refresh').disabled) return
   $('refresh').disabled = true
   try {
     const url = 'https://raw.githubusercontent.com/' + repo + '/scores/records.json?t=' + Math.floor(Date.now()/30000)
-    const response = await fetch(url, {signal:AbortSignal.timeout(10000), credentials:'omit'})
-    if (!response.ok) throw Error('Score request failed')
-    const list = await response.json()
-    if (!Array.isArray(list) || list.length !== 3 || !list.every(r => r === null ||
-      (Number.isSafeInteger(r.cs) && r.cs >= 0 && /^[a-z0-9-]{1,39}$/i.test(r.user)))) throw Error('Invalid records')
-    records = list
+    records = await readRecords(url).catch(() =>
+      readRecords('https://api.github.com/repos/' + repo + '/contents/records.json?ref=scores',
+        {Accept:'application/vnd.github.raw+json'}))
     $('loadError').hidden = true
   } catch {
     $('loadError').hidden = false
