@@ -105,3 +105,56 @@ dialog button{padding:10px 22px;font-weight:bold;border-radius:9px;width:100%}
 @media(max-width:370px){
   .controls button{padding:0 6px}.tools button{padding:6px}.metrics svg,.art{display:none}
 }
+
+.sidebar{min-width:0}
+.hall{border:1px solid #263f62;border-radius:15px;padding:14px 19px 9px;margin-top:20px;background:linear-gradient(117deg,#10213c,#0b162b 68%)}
+.hall-head,.hall-head h2,#refresh{display:flex;align-items:center;gap:9px}
+.hall-head{justify-content:space-between}
+.hall-head h2{font-size:18px;line-height:1.3;letter-spacing:-.02em;margin:0}
+.hall-head h2 svg{color:#ffc571}
+#refresh{color:var(--quiet);font-size:12px;gap:5px;padding:5px 0}
+#refresh:hover,.hall a:hover{color:#7de2ff}
+#refresh:disabled{opacity:.55}
+#refresh svg{width:14px;height:14px}
+.hall table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:14px;text-align:left;margin-top:6px}
+.hall th{color:#94abc9;font-size:12px;font-weight:500}
+.hall th:first-child{width:27%}
+.hall th:last-child{width:30%}
+.hall th,.hall td{padding:6px 0}
+.hall td{border-top:1px solid #213454}
+.hall :is(th,td):last-child{text-align:right}
+.hall td:last-child{font:600 15px var(--mono)}
+.hall tbody th{font-size:14px;font-weight:600;border-top:1px solid #213454;color:#60e5cc}
+.hall tbody tr:nth-child(2) th{color:#80baff}
+.hall tbody tr:nth-child(3) th{color:#b99aff}
+.hall td:nth-child(2),.hall .empty{color:#9fb4d1;font-weight:400}
+.hall a{display:block;color:#f2f6ff;text-decoration:none;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#share{border-top:1px solid #233758;margin-top:14px;padding:15px 6px 0;text-align:center}
+#submit{display:inline-block;font-size:15px;font-weight:600;padding:10px 20px;border-radius:10px;background:#2266e4;text-decoration:none}
+#submit:hover{background:#357bf4}
+#share p,#loadError{font-size:13px;color:var(--quiet);margin:9px 0 2px}
+#loadError{color:#fac47d}
+#rules{max-height:90svh}
+@media(min-width:901px){
+  .art{width:96%;margin:-8px 2% 0}
+  .description{margin:9px 0 16px}
+  .keys{margin-top:17px}
+  h1{font-size:clamp(44px,4.2vw,58px)}
+}
+@media(min-width:901px) and (max-height:800px){
+  .art{width:85%;margin:-8px 7.5% 0}
+  .hall{margin-top:14px;padding-top:10px}
+  .hall td,.hall th{padding-block:5px}
+  .keys{margin-top:12px}
+  #levels button{padding-block:9px}
+}
+@media(max-width:900px){
+  .sidebar{display:contents}
+  main{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .hall{order:2;margin-top:14px;padding:12px 15px}
+}
+@media(max-width:380px){
+  .hall td:last-child{font-size:13px}
+  .hall th:first-child{width:30%}
+  .hall th:last-child{width:32%}
+}

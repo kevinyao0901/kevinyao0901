@@ -6,8 +6,9 @@
   <meta name="theme-color" content="#070d1a">
   <title>Minesweeper · Kevin Arcade</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 28 16 3 30 28ZM10 24 16 13 22 24Z' fill-rule='evenodd' fill='%234e9aff'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="game.css">
-  <script defer src="game.js"></script>
+  <link rel="stylesheet" href="game.css?v=2">
+  <script defer src="rules.js?v=2"></script>
+  <script defer src="game.js?v=2"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
@@ -27,6 +28,7 @@
   </div>
 </header>
 <main>
+  <div class="sidebar">
   <section class="intro">
     <div class="art" aria-hidden="true"><img src="cover.svg" alt=""></div>
     <h1 data-text="title">Minesweeper</h1>
@@ -36,8 +38,20 @@
       <button type="button" aria-pressed="false"><span data-text="medium">Medium</span><small>12 × 12</small></button>
       <button type="button" aria-pressed="false"><span data-text="hard">Hard</span><small>16 × 16</small></button>
     </div>
-    <div class="keys"><span><kbd>F</kbd> <span data-text="flag">Flag</span></span><span><kbd>R</kbd> <span data-text="new">New game</span></span><span><kbd>↑↓←→</kbd> <span data-text="move">Move</span></span></div>
   </section>
+  <section class="hall" aria-labelledby="hallHeading">
+    <div class="hall-head">
+      <h2 id="hallHeading"><svg aria-hidden="true"><use href="#best"/></svg><span data-text="hall">Hall of Fame</span></h2>
+      <button id="refresh" type="button"><svg aria-hidden="true"><use href="#restart"/></svg><span data-text="refresh">Refresh</span></button>
+    </div>
+    <table>
+      <thead><tr><th data-text="difficulty">Difficulty</th><th data-text="player">Player</th><th data-text="fastest">Fastest</th></tr></thead>
+      <tbody id="ranking" aria-live="polite"></tbody>
+    </table>
+    <p id="loadError" hidden data-text="offline"></p>
+  </section>
+  <div class="keys"><span><kbd>F</kbd> <span data-text="flag">Flag</span></span><span><kbd>R</kbd> <span data-text="new">New game</span></span><span><kbd>↑↓←→</kbd> <span data-text="move">Move</span></span></div>
+  </div>
   <section class="console" aria-label="Minesweeper">
     <div class="metrics">
       <div><svg><use href="#mine"/></svg><div><small data-text="mines">Mines</small><strong id="left">10</strong></div></div>
@@ -53,12 +67,17 @@
       <button id="newGame" type="button"><svg><use href="#restart"/></svg><span data-text="new">New game</span></button>
     </div>
     <p id="status" role="status"></p>
+    <div id="share" hidden>
+      <a id="submit" target="_blank" rel="noopener noreferrer" data-text="submit"></a>
+      <p data-text="notice"></p>
+    </div>
   </section>
 </main>
 <dialog id="rules">
   <form method="dialog">
     <h2 data-text="help">How to play</h2>
     <p data-text="rule1"></p><p data-text="rule2"></p><p data-text="rule3"></p><p data-text="rule4"></p>
+    <p data-text="rule5"></p>
     <button data-text="back" autofocus>Got it</button>
   </form>
 </dialog>
