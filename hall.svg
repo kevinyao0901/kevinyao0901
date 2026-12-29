@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="726" height="232" viewBox="0 0 726 232" font-family="Arial,Helvetica,sans-serif" font-size="24">
+  <title>Minesweeper Hall of Fame</title>
+  <rect width="726" height="232" rx="14" fill="#0b162c"/>
+  <path d="M37 23h22v9a11 11 0 0 1-22 0ZM37 26h-7q0 11 8 11m21-11h7q0 11-8 11M48 43v7m-8 0h16" stroke="#ffca7a" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+  <text x="82" y="45" fill="#eff6ff" font-size="26" font-weight="bold">Hall of Fame</text>
+  <text x="690" y="44" text-anchor="end" fill="#afc6e8" font-size="19">Fastest clears</text>
+  <path d="M32 66H694M32 124H694M32 174H694" stroke="#253958"/>
+  <g transform="translate(0 107)">
+    <circle cx="40" cy="-7" r="6" fill="#66edd6"/>
+    <text x="62" fill="#66edd6">Easy</text>
+    <text x="247" fill="#9bb2d1">Be the first</text>
+    <text x="690" text-anchor="end" font-family="Consolas,monospace" fill="#e8f3ff">––:––.––</text>
+  </g>
+  <g transform="translate(0 157)">
+    <circle cx="40" cy="-7" r="6" fill="#78baff"/>
+    <text x="62" fill="#78baff">Medium</text>
+    <text x="247" fill="#9bb2d1">Be the first</text>
+    <text x="690" text-anchor="end" font-family="Consolas,monospace" fill="#e8f3ff">––:––.––</text>
+  </g>
+  <g transform="translate(0 207)">
+    <circle cx="40" cy="-7" r="6" fill="#b39aff"/>
+    <text x="62" fill="#b39aff">Hard</text>
+    <text x="247" fill="#9bb2d1">Be the first</text>
+    <text x="690" text-anchor="end" font-family="Consolas,monospace" fill="#e8f3ff">––:––.––</text>
+  </g>
+</svg>
